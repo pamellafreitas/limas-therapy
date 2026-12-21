@@ -68,7 +68,7 @@
   </url>
   <url>
     <loc>https://limastherapy.com.br/blog</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -141,6 +141,18 @@
   <url>
     <loc>https://limastherapy.com.br/o-que-e-day-spa</loc>
     <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://limastherapy.com.br/pes-inchados-no-calor</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://limastherapy.com.br/dor-no-joelho-ao-correr</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
